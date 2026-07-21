@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Café Wink — real photo based website concept for the café in Shreshtha Vihar, New Delhi."
+  />
+  <meta name="theme-color" content="#f6eee6" />
+  <title>Café Wink — Real Photo Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./main.css?v=5" />
+
+  <style>
+    .reveal,
+    .reveal.will-animate,
+    .reveal.visible {
+      opacity: 1 !important;
+      transform: none !important;
+      visibility: visible !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav shell">
+      <a class="brand" href="#home" aria-label="Café Wink home">
+        <span class="brand-mark">W</span>
+        <span class="brand-copy">
+          <strong>Café Wink</strong>
+          <small>कैफे विंक</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Highlights</a>
+        <a href="#experience">Experience</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="icon-button" href="tel:+919289300949" aria-label="Call Café Wink">☎</a>
+        <a class="button button-dark nav-book" href="#reserve">Reserve a table</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-pattern" aria-hidden="true"></div>
+
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">REAL PHOTOS · REAL VIBE</p>
+
+          <h1 class="reveal delay-1">
+            Elevate your café
+            experience with
+            <span>Café Wink.</span>
+          </h1>
+
+          <p class="hero-intro reveal delay-2">
+            Elegant interiors, bright window seating, creamy pasta, fresh mocktails,
+            and a warm neighbourhood dining mood near Anand Vihar.
+          </p>
+
+          <div class="hero-actions reveal delay-3">
+            <a class="button button-brown" href="#menu">Explore highlights</a>
+            <a class="text-button" href="#reserve">
+              Reserve a table
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="hero-proof reveal delay-4">
+            <div class="guest-stack">
+              <span>Y</span>
+              <span>K</span>
+              <span>R</span>
+              <span>+</span>
+            </div>
+            <div>
+              <strong>9,447 guest reviews</strong>
+              <small>Rated 4.3 on Google</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-2">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+
+          <div class="hero-image-card">
+            <img src="./assets/hero-interior.webp" alt="Café Wink green dining space with vintage chairs and large windows" />
+          </div>
+
+          <div class="floating-product product-one">
+            <img src="./assets/pizza-signature.jpg" alt="Pizza at Café Wink" />
+            <div>
+              <small>Chef's highlight</small>
+              <strong>Signature Pizza</strong>
+            </div>
+          </div>
+
+          <div class="floating-product product-two">
+            <img src="./assets/mojito-signature.webp" alt="Watermelon mojito at Café Wink" />
+            <div>
+              <small>Fresh & bright</small>
+              <strong>Watermelon Mojito</strong>
+            </div>
+          </div>
+
+          <div class="hero-price-card">
+            <small>AVERAGE FOR TWO</small>
+            <strong>₹800+</strong>
+            <span>Comfort food, drinks, and dessert</span>
+          </div>
+
+          <div class="hero-rating">
+            <span>★</span>
+            <strong>4.3</strong>
+            <small>Google rating</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell hero-stats reveal">
+        <article>
+          <strong data-count="7">0</strong>
+          <span>Real uploaded photos used</span>
+        </article>
+        <article>
+          <strong data-count="9447">0</strong>
+          <span>Guest reviews</span>
+        </article>
+        <article>
+          <strong data-count="4.3">0</strong>
+          <span>Google rating</span>
+        </article>
+        <article>
+          <strong>8:30 AM</strong>
+          <span>Opening time</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="products section" id="menu">
+      <div class="shell">
+        <div class="section-heading centered reveal">
+          <p class="section-label">REAL PHOTO HIGHLIGHTS</p>
+          <h2>Food, drinks, and the actual space.</h2>
+          <p>
+            This version now uses the real Café Wink pictures you uploaded.
+          </p>
+        </div>
+
+        <div class="product-tabs reveal delay-1" role="tablist" aria-label="Highlight filters">
+          <button class="product-tab active" type="button" data-filter="all">All</button>
+          <button class="product-tab" type="button" data-filter="food">Food</button>
+          <button class="product-tab" type="button" data-filter="drinks">Drinks</button>
+          <button class="product-tab" type="button" data-filter="space">Space</button>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal" data-category="food">
+            <div class="product-image soft-yellow">
+              <img src="./assets/pasta-alfredo.webp" alt="Creamy white sauce pasta" />
+              <span class="rating-chip">★ Guest favourite</span>
+            </div>
+            <small>CREAMY COMFORT</small>
+            <h3>White Sauce Pasta</h3>
+            <div class="product-meta">
+              <span>Rich · Creamy</span>
+              <strong>Italian classic</strong>
+            </div>
+            <a href="#reserve">Dine in and try it <span>↗</span></a>
+          </article>
+
+          <article class="product-card reveal delay-1" data-category="food">
+            <div class="product-image soft-green">
+              <img src="./assets/pizza-signature.jpg" alt="Pizza with a cold drink at Café Wink" />
+              <span class="rating-chip">★ Table special</span>
+            </div>
+            <small>SIGNATURE BITE</small>
+            <h3>Pizza & Cooler</h3>
+            <div class="product-meta">
+              <span>Cheesy · Fresh</span>
+              <strong>Perfect for sharing</strong>
+            </div>
+            <a href="#reserve">Reserve a table <span>↗</span></a>
+          </article>
+
+          <article class="product-card reveal delay-2" data-category="drinks">
+            <div class="product-image soft-pink">
+              <img src="./assets/mojito-signature.webp" alt="Watermelon mojito drink" />
+              <span class="rating-chip">★ Refreshing</span>
+            </div>
+            <small>SIGNATURE SIP</small>
+            <h3>Watermelon Mojito</h3>
+            <div class="product-meta">
+              <span>Minty · Fruity</span>
+              <strong>Bright & chilled</strong>
+            </div>
+            <a href="#reserve">Try the drink menu <span>↗</span></a>
+          </article>
+
+          <article class="product-card reveal delay-3" data-category="space">
+            <div class="product-image soft-lilac">
+              <img src="./assets/dining-room.jpg" alt="Vintage style dining room inside Café Wink" />
+              <span class="rating-chip">★ Ambience</span>
+            </div>
+            <small>ACTUAL INTERIOR</small>
+            <h3>Elegant Dining Space</h3>
+            <div class="product-meta">
+              <span>Bright · Vintage</span>
+              <strong>Window-side seating</strong>
+            </div>
+            <a href="#experience">See the full vibe <span>↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="discover section" id="experience">
+      <div class="shell discover-grid">
+        <div class="discover-copy reveal">
+          <p class="section-label">DISCOVER THE WINK EXPERIENCE</p>
+          <h2>Actual interiors with a cozy, elegant mood.</h2>
+          <p>
+            From the festive counter décor to floral chairs and large glass windows,
+            Café Wink feels warm, bright, and very photo-friendly.
+          </p>
+
+          <div class="discover-points">
+            <article>
+              <span>01</span>
+              <div>
+                <h3>Warm festive details</h3>
+                <p>Decorative lighting, hanging accents, and a welcoming service counter.</p>
+              </div>
+            </article>
+            <article>
+              <span>02</span>
+              <div>
+                <h3>Beautiful seating areas</h3>
+                <p>Vintage-style chairs, wooden tables, and softly lit interiors.</p>
+              </div>
+            </article>
+            <article>
+              <span>03</span>
+              <div>
+                <h3>Street-facing windows</h3>
+                <p>Natural light and a calm atmosphere for long café conversations.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="discover-visual reveal delay-1">
+          <div class="discover-main">
+            <img src="./assets/interior-counter.webp" alt="Festive decorated interior and service counter at Café Wink" />
+          </div>
+
+          <div class="mini-photo mini-one">
+            <img src="./assets/storefront.jpg" alt="Café Wink exterior storefront" />
+          </div>
+
+          <div class="mini-photo mini-two">
+            <img src="./assets/pasta-alfredo.webp" alt="Pasta at Café Wink" />
+          </div>
+
+          <div class="discover-badge">
+            <strong>Women-owned</strong>
+            <span>LGBTQ+ friendly · Family friendly</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="easy section">
+      <div class="shell">
+        <div class="section-heading centered reveal">
+          <p class="section-label">WHY PEOPLE LIKE IT</p>
+          <h2>Everything you need for an easy café plan.</h2>
+        </div>
+
+        <div class="easy-layout">
+          <article class="easy-item reveal">
+            <span class="easy-icon">☕</span>
+            <h3>All-day comfort</h3>
+            <p>Italian and Continental favourites in a relaxed setting.</p>
+          </article>
+
+          <article class="easy-item reveal delay-1">
+            <span class="easy-icon">✦</span>
+            <h3>Photo-worthy plating</h3>
+            <p>From creamy pasta to colourful mocktails and pizzas.</p>
+          </article>
+
+          <div class="easy-center reveal delay-2">
+            <div class="easy-circle"></div>
+            <img src="./assets/storefront.jpg" alt="Café Wink exterior" />
+          </div>
+
+          <article class="easy-item reveal delay-1">
+            <span class="easy-icon">⌂</span>
+            <h3>Comfortable space</h3>
+            <p>Vintage chairs, window seating, and a calm ambience.</p>
+          </article>
+
+          <article class="easy-item reveal delay-2">
+            <span class="easy-icon">↗</span>
+            <h3>Easy reservations</h3>
+            <p>Request a table directly through WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="shell">
+        <div class="section-heading centered reveal">
+          <p class="section-label">GUEST FEEDBACK</p>
+          <h2>What people remember about Wink.</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-head">
+              <span class="review-avatar">YM</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p>
+              “Warm, cozy ambience and a lovely place to spend time with family
+              and friends.”
+            </p>
+            <strong>Yugant Manav</strong>
+            <small>Google reviewer</small>
+          </article>
+
+          <article class="review-card reveal delay-1">
+            <div class="review-head">
+              <span class="review-avatar">KC</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p>
+              “Comfortable, well-maintained, and relaxing. The background music
+              adds to the experience.”
+            </p>
+            <strong>Kamal Chatrath</strong>
+            <small>Google reviewer</small>
+          </article>
+
+          <article class="review-card reveal delay-2">
+            <div class="review-head">
+              <span class="review-avatar">KG</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p>
+              “The drinks were excellent, the pasta was flavourful, and the décor
+              felt special.”
+            </p>
+            <strong>Kriti Gupta</strong>
+            <small>Google reviewer</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserve section" id="reserve">
+      <div class="shell reserve-grid">
+        <div class="reserve-copy reveal">
+          <p class="section-label">RESERVE YOUR TABLE</p>
+          <h2>Make your next café plan easy.</h2>
+          <p>
+            Choose your date, time, and group size. Your request opens directly
+            in WhatsApp for confirmation.
+          </p>
+
+          <div class="reserve-contact">
+            <a href="tel:+919289300949">
+              <span>☎</span>
+              <div>
+                <small>CALL</small>
+                <strong>+91 92893 00949</strong>
+              </div>
+            </a>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Cafe+Wink+Sikka+Galaxy+Shreshtha+Vihar+Delhi"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>↗</span>
+              <div>
+                <small>DIRECTIONS</small>
+                <strong>Shreshtha Vihar, Delhi</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="reserve-form reveal delay-1" id="reservation-form">
+          <div class="form-row">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+
+            <label>
+              Phone
+              <input type="tel" name="phone" placeholder="+91" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Date
+              <input type="date" name="date" required />
+            </label>
+
+            <label>
+              Time
+              <select name="time" required>
+                <option value="">Choose time</option>
+                <option>9:00 AM</option>
+                <option>11:00 AM</option>
+                <option>1:00 PM</option>
+                <option>3:00 PM</option>
+                <option>5:00 PM</option>
+                <option>7:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </label>
+          </div>
+
+          <label>
+            Guests
+            <select name="guests" required>
+              <option value="">Choose guests</option>
+              <option>1 guest</option>
+              <option>2 guests</option>
+              <option>3 guests</option>
+              <option>4 guests</option>
+              <option>5 guests</option>
+              <option>6+ guests</option>
+            </select>
+          </label>
+
+          <label>
+            Special request
+            <textarea
+              name="message"
+              rows="3"
+              placeholder="Window table, birthday, dietary request..."
+            ></textarea>
+          </label>
+
+          <button class="button button-dark button-full" type="submit">
+            Request on WhatsApp
+            <span>↗</span>
+          </button>
+
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-map">
+        <img src="./assets/storefront.jpg" alt="Café Wink exterior storefront" />
+        <div class="map-card">
+          <span>W</span>
+          <div>
+            <strong>Café Wink</strong>
+            <small>Shreshtha Vihar</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="visit-copy reveal">
+        <p class="section-label">VISIT US</p>
+        <h2>Meet us near Anand Vihar.</h2>
+        <address>
+          Sikka Galaxy, G-1, near DAV Public School,<br />
+          Shreshtha Vihar, Anand Vihar,<br />
+          New Delhi, Delhi 110092
+        </address>
+
+        <div class="visit-details">
+          <div>
+            <span>Daily</span>
+            <strong>8:30 AM — 11:00 PM</strong>
+          </div>
+          <div>
+            <span>Phone</span>
+            <strong>+91 92893 00949</strong>
+          </div>
+        </div>
+
+        <a
+          class="button button-brown"
+          href="https://www.google.com/maps/dir/?api=1&destination=Cafe+Wink+Sikka+Galaxy+Shreshtha+Vihar+Delhi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open in Google Maps
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-main">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark">W</span>
+        <span class="brand-copy">
+          <strong>Café Wink</strong>
+          <small>कैफे विंक</small>
+        </span>
+      </a>
+
+      <p>Good food. Warm light. One more reason to stay.</p>
+
+      <div class="footer-links">
+        <a href="#menu">Highlights</a>
+        <a href="#reserve">Reservations</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Location</a>
+      </div>
+    </div>
+
+    <div class="shell footer-bottom">
+      <span>© <span id="year"></span> Café Wink concept website.</span>
+      <span>Updated with actual uploaded photos.</span>
+    </div>
+  </footer>
+
+  <a class="floating-call" href="tel:+919289300949" aria-label="Call Café Wink">☎</a>
+
+  <script src="./main.js?v=5" defer></script>
+</body>
+</html>
